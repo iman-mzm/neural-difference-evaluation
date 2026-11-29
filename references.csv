@@ -1,0 +1,19 @@
+source,source_id,cipher,rounds,diff,model,reported_accuracy,reported_params,input,comparison_note
+Gohr 2019,10.1007/978-3-030-26951-7_6,speck,5,0x00400000,Residual,0.929,,ciphertext pair,different training schedule
+Gohr 2019,10.1007/978-3-030-26951-7_6,speck,6,0x00400000,Residual,0.788,,ciphertext pair,different training schedule
+Gohr 2019,10.1007/978-3-030-26951-7_6,speck,7,0x00400000,Residual,0.616,,ciphertext pair,staged training
+Gohr 2019,10.1007/978-3-030-26951-7_6,speck,8,0x00400000,Residual,0.514,,ciphertext pair,staged training
+F. Li 2024,10.1109/EIECC64539.2024.10929185,speck,4,0x00400000,MobileNet,0.784,,ciphertext pair,50 epochs and different architecture
+F. Li 2024,10.1109/EIECC64539.2024.10929185,speck,5,0x00400000,MobileNet,0.618,,ciphertext pair,50 epochs and different architecture
+F. Li 2024,10.1109/EIECC64539.2024.10929185,speck,6,0x00400000,MobileNet,0.555,,ciphertext pair,50 epochs and different architecture
+F. Li 2024,10.1109/EIECC64539.2024.10929185,speck,7,0x00400000,MobileNet,0.504,,ciphertext pair,50 epochs and different architecture
+F. Li 2024,10.1109/EIECC64539.2024.10929185,gift,4,0x000000000000000a,MobileNet,0.794,33937,ciphertext pair,50 epochs and different architecture
+F. Li 2024,10.1109/EIECC64539.2024.10929185,gift,5,0x000000000000000a,MobileNet,0.592,33937,ciphertext pair,50 epochs and different architecture
+F. Li 2024,10.1109/EIECC64539.2024.10929185,gift,6,0x000000000000000a,MobileNet,0.516,33937,ciphertext pair,50 epochs and different architecture
+Xu et al. 2025,10.1109/TIFS.2025.3629547,gift,7,0x000000c000000000,DDC-selected,,,not matched,reported effective input difference
+Xu et al. 2025,10.1109/TIFS.2025.3629547,gift,7,0x0000000000000e00,DDC-selected,,,not matched,reported effective input difference
+L. Li et al. 2026,10.1109/JIOT.2026.3732987,gift,5,0x000000000000000e,ISRN,0.9999,,delta C and previous-round view,different representation and protocol
+L. Li et al. 2026,10.1109/JIOT.2026.3732987,gift,6,0x0000000000c00000,ISRN,0.9492,,delta C and previous-round view,different representation and protocol
+L. Li et al. 2026,10.1109/JIOT.2026.3732987,gift,7,0x0000000000c00000,ISRN,0.7981,,delta C and previous-round view,different representation and protocol
+L. Li et al. 2026,10.1109/JIOT.2026.3732987,gift,8,0x00000000000e0000,ISRN,0.6015,,delta C and previous-round view,different representation and protocol
+L. Li et al. 2026,10.1109/JIOT.2026.3732987,gift,9,0x00000000000e0000,ISRN,0.5198,,delta C and previous-round view,different representation and protocol

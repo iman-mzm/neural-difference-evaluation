@@ -88,3 +88,13 @@ The report directory `results_fresh/summary/` contains CSV tables, statistical s
 See [Experimental protocol](EXPERIMENTS.md) for the exact data budgets, seed assignments, search stages, baselines, ablation settings, staged commands and statistical conventions. See [Validation](VALIDATION.md) for completed implementation checks and checks that remain to be performed on the target GPU environment.
 
 The search is restricted to its defined candidate pool and does not guarantee global optimality. Comparisons with published accuracies are contextual when training schedules or input encodings differ. Results across seeds, validation-selected runs and best observed test accuracies are reported separately. Weak or absent distinguishing signals in the tested higher rounds do not establish cipher security.
+
+## Experimental Results
+
+The experimental results supporting the paper are available in the following locations:
+
+- [Aggregated results, statistical analyses, ablation studies, and figures](results_fresh/summary/)
+- [Experimental configuration and source-code hashes](results_fresh/manifest.json)
+- [Complete detailed experimental results](../../releases)
+
+The complete results archive contains candidate rankings, specialist training histories, evaluation metrics, independent confirmation experiments, statistical comparisons, and extended-budget experiments.

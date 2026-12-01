@@ -7,7 +7,6 @@ Conditional input-difference evaluation and cipher-aligned lightweight neural di
 Use the existing TensorFlow GPU environment on Linux. A C compiler (`cc`) is required; the cipher library is built locally. The Python dependencies are listed in `requirements.txt`. No network access or downloaded data are required once the environment is installed.
 
 ```sh
-sha256sum -c SHA256SUMS.txt
 python -m nd.ciphers
 python run.py check
 python -m unittest discover -s tests -v

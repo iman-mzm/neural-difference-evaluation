@@ -29,13 +29,13 @@ python -m pip install -r requirements.txt
 ```
 
 No downloaded datasets are required. All training and evaluation pairs are generated locally. Once the environment is installed, the experiments can run offline.
+The reported experiments were conducted on an NVIDIA GeForce RTX 5090 using Python 3.12.14, TensorFlow 2.21.0, and Keras 3.15.1, with mixed float16 precision and JIT compilation disabled.
 
 ## Quick start
 
 Check the source and cipher implementation:
 
 ```sh
-sha256sum -c SHA256SUMS.txt
 python -m nd.ciphers
 python run.py check
 python -m unittest discover -s tests -v
@@ -52,7 +52,7 @@ The smoke run checks the pipeline; its accuracy is not a research result.
 ## Reproducing the experiments
 
 ```sh
-python run.py all --out results_fresh
+python run.py all --out results_reproduction
 ```
 
 This runs the main experiments, independent confirmation, extended training and top-two control, and generates the summaries and figures. Each main round is executed in a separate process. Full runs require substantial GPU time and disk space.
@@ -62,11 +62,11 @@ An interrupted run can be resumed by repeating the same command. Completed tasks
 To regenerate reports and collect the results:
 
 ```sh
-python run.py report --out results_fresh
-python collect_results.py results_fresh --output results_fresh.zip
+python run.py report --out results_reproduction
+python collect_results.py results_reproduction --output results_reproduction.zip
 ```
 
-The report directory `results_fresh/summary/` contains CSV tables, statistical summaries and figures in PDF, SVG and PNG formats. Detailed histories, predictions and checkpoints are stored in the experiment directories. Add `--predictions` or `--weights` to the collection command when those files are needed.
+The report directory `results_reproduction/summary/` contains CSV tables, statistical summaries and figures in PDF, SVG and PNG formats. Detailed histories, predictions and checkpoints are stored in the experiment directories. Add `--predictions` or `--weights` to the collection command when those files are needed.
 
 ## Repository layout
 
@@ -85,7 +85,7 @@ The report directory `results_fresh/summary/` contains CSV tables, statistical s
 
 ## Protocol and interpretation
 
-See [Experimental protocol](EXPERIMENTS.md) for the exact data budgets, seed assignments, search stages, baselines, ablation settings, staged commands and statistical conventions. See [Validation](VALIDATION.md) for completed implementation checks and checks that remain to be performed on the target GPU environment.
+See [Experimental protocol](EXPERIMENTS.md) for the exact data budgets, seed assignments, search stages, baselines, ablation settings, staged commands and statistical conventions.
 
 The search is restricted to its defined candidate pool and does not guarantee global optimality. Comparisons with published accuracies are contextual when training schedules or input encodings differ. Results across seeds, validation-selected runs and best observed test accuracies are reported separately. Weak or absent distinguishing signals in the tested higher rounds do not establish cipher security.
 
@@ -97,4 +97,4 @@ The experimental results supporting the paper are available in the following loc
 - [Experimental configuration and source-code hashes](results_fresh/manifest.json)
 - [Complete detailed experimental results](../../releases)
 
-The complete results archive contains candidate rankings, specialist training histories, evaluation metrics, independent confirmation experiments, statistical comparisons, and extended-budget experiments.
+The released archive contains numerical results, training histories, candidate rankings, statistical summaries, and generated figures. Model weights and raw prediction arrays are not included. The reported paired statistical results are available in `paired_tests.csv`; independent recomputation of these tests requires the corresponding prediction arrays or reproduction of the experiments.

@@ -11,8 +11,8 @@ python -m nd.ciphers
 python run.py check
 python -m unittest discover -s tests -v
 python run.py smoke --out smoke --no-ablations
-python run.py all --out results_fresh
-python collect_results.py results_fresh --output results_fresh.zip
+python run.py all --out results_reproduction
+python collect_results.py results_reproduction --output results_reproduction.zip
 ```
 
 The smoke profile is an execution check, not an accuracy experiment. For a smoke run with controls, omit `--no-ablations` and use another output directory. Use `all` for the complete experiment. It runs each round in a fresh process and then runs independent difference confirmation, extended training and the top-two selection control. It regenerates the reports at the end. Full runs require considerable GPU time and disk space.
@@ -20,12 +20,12 @@ The smoke profile is an execution check, not an accuracy experiment. For a smoke
 For a staged run with the same settings:
 
 ```sh
-python run.py run --cipher speck --rounds 5,6,7,8,9 --out results_fresh
-python run.py run --cipher gift --rounds 4,5,6,7,8,9 --out results_fresh
-python run.py confirmation --out results_fresh
-python run.py budget --epochs 50 --out results_fresh
-python run.py shortlist --out results_fresh
-python run.py report --out results_fresh
+python run.py run --cipher speck --rounds 5,6,7,8,9 --out results_reproduction
+python run.py run --cipher gift --rounds 4,5,6,7,8,9 --out results_reproduction
+python run.py confirmation --out results_reproduction
+python run.py budget --epochs 50 --out results_reproduction
+python run.py shortlist --out results_reproduction
+python run.py report --out results_reproduction
 ```
 
 Default coverage is SPECK 5–9 and GIFT 4–9. Do not mix output directories from different code or configurations. Completed tasks are reused; an incomplete fit restarts. After an interruption, rerun the same command. A manifest records source hashes, environment, precision, seeds and budgets. `report` may be run on a completed subset. Only one training command should write to a given directory at a time.

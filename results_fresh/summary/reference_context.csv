@@ -1,0 +1,61 @@
+source,source_id,cipher,rounds,diff,model,reported_accuracy,reported_params,input,comparison_note,local_model,local_accuracy,local_runs,local_params
+Gohr 2019,10.1007/978-3-030-26951-7_6,speck,5,0x00400000,Residual,0.929,,ciphertext pair,different training schedule,fused_aligned,0.922977,3,14625
+Gohr 2019,10.1007/978-3-030-26951-7_6,speck,5,0x00400000,Residual,0.929,,ciphertext pair,different training schedule,gohr10_aligned,0.9279603333333334,3,102657
+Gohr 2019,10.1007/978-3-030-26951-7_6,speck,5,0x00400000,Residual,0.929,,ciphertext pair,different training schedule,gohr10,0.9266276666666666,3,102497
+Gohr 2019,10.1007/978-3-030-26951-7_6,speck,5,0x00400000,Residual,0.929,,ciphertext pair,different training schedule,gohr1_aligned,0.9257476666666667,3,44481
+Gohr 2019,10.1007/978-3-030-26951-7_6,speck,5,0x00400000,Residual,0.929,,ciphertext pair,different training schedule,gohr1,0.9246276666666667,3,44321
+Gohr 2019,10.1007/978-3-030-26951-7_6,speck,6,0x00400000,Residual,0.788,,ciphertext pair,different training schedule,fused_aligned,0.7725726666666667,3,14625
+Gohr 2019,10.1007/978-3-030-26951-7_6,speck,6,0x00400000,Residual,0.788,,ciphertext pair,different training schedule,gohr10_aligned,0.7854000000000001,3,102657
+Gohr 2019,10.1007/978-3-030-26951-7_6,speck,6,0x00400000,Residual,0.788,,ciphertext pair,different training schedule,gohr10,0.784595,3,102497
+Gohr 2019,10.1007/978-3-030-26951-7_6,speck,6,0x00400000,Residual,0.788,,ciphertext pair,different training schedule,gohr1_aligned,0.7794746666666666,3,44481
+Gohr 2019,10.1007/978-3-030-26951-7_6,speck,6,0x00400000,Residual,0.788,,ciphertext pair,different training schedule,gohr1,0.7817266666666667,3,44321
+Gohr 2019,10.1007/978-3-030-26951-7_6,speck,7,0x00400000,Residual,0.616,,ciphertext pair,staged training,fused_aligned,0.6085666666666666,3,14625
+Gohr 2019,10.1007/978-3-030-26951-7_6,speck,7,0x00400000,Residual,0.616,,ciphertext pair,staged training,gohr10_aligned,0.6105916666666666,3,102657
+Gohr 2019,10.1007/978-3-030-26951-7_6,speck,7,0x00400000,Residual,0.616,,ciphertext pair,staged training,gohr10,0.6103813333333333,3,102497
+Gohr 2019,10.1007/978-3-030-26951-7_6,speck,7,0x00400000,Residual,0.616,,ciphertext pair,staged training,gohr1_aligned,0.608522,3,44481
+Gohr 2019,10.1007/978-3-030-26951-7_6,speck,7,0x00400000,Residual,0.616,,ciphertext pair,staged training,gohr1,0.6061523333333333,3,44321
+Gohr 2019,10.1007/978-3-030-26951-7_6,speck,8,0x00400000,Residual,0.514,,ciphertext pair,staged training,fused_aligned,0.5001846666666666,3,14625
+Gohr 2019,10.1007/978-3-030-26951-7_6,speck,8,0x00400000,Residual,0.514,,ciphertext pair,staged training,gohr10,0.49989533333333336,3,102497
+Gohr 2019,10.1007/978-3-030-26951-7_6,speck,8,0x00400000,Residual,0.514,,ciphertext pair,staged training,gohr1,0.4998096666666667,3,44321
+F. Li 2024,10.1109/EIECC64539.2024.10929185,speck,4,0x00400000,MobileNet,0.784,,ciphertext pair,50 epochs and different architecture,,,0,
+F. Li 2024,10.1109/EIECC64539.2024.10929185,speck,5,0x00400000,MobileNet,0.618,,ciphertext pair,50 epochs and different architecture,fused_aligned,0.922977,3,14625
+F. Li 2024,10.1109/EIECC64539.2024.10929185,speck,5,0x00400000,MobileNet,0.618,,ciphertext pair,50 epochs and different architecture,gohr10_aligned,0.9279603333333334,3,102657
+F. Li 2024,10.1109/EIECC64539.2024.10929185,speck,5,0x00400000,MobileNet,0.618,,ciphertext pair,50 epochs and different architecture,gohr10,0.9266276666666666,3,102497
+F. Li 2024,10.1109/EIECC64539.2024.10929185,speck,5,0x00400000,MobileNet,0.618,,ciphertext pair,50 epochs and different architecture,gohr1_aligned,0.9257476666666667,3,44481
+F. Li 2024,10.1109/EIECC64539.2024.10929185,speck,5,0x00400000,MobileNet,0.618,,ciphertext pair,50 epochs and different architecture,gohr1,0.9246276666666667,3,44321
+F. Li 2024,10.1109/EIECC64539.2024.10929185,speck,6,0x00400000,MobileNet,0.555,,ciphertext pair,50 epochs and different architecture,fused_aligned,0.7725726666666667,3,14625
+F. Li 2024,10.1109/EIECC64539.2024.10929185,speck,6,0x00400000,MobileNet,0.555,,ciphertext pair,50 epochs and different architecture,gohr10_aligned,0.7854000000000001,3,102657
+F. Li 2024,10.1109/EIECC64539.2024.10929185,speck,6,0x00400000,MobileNet,0.555,,ciphertext pair,50 epochs and different architecture,gohr10,0.784595,3,102497
+F. Li 2024,10.1109/EIECC64539.2024.10929185,speck,6,0x00400000,MobileNet,0.555,,ciphertext pair,50 epochs and different architecture,gohr1_aligned,0.7794746666666666,3,44481
+F. Li 2024,10.1109/EIECC64539.2024.10929185,speck,6,0x00400000,MobileNet,0.555,,ciphertext pair,50 epochs and different architecture,gohr1,0.7817266666666667,3,44321
+F. Li 2024,10.1109/EIECC64539.2024.10929185,speck,7,0x00400000,MobileNet,0.504,,ciphertext pair,50 epochs and different architecture,fused_aligned,0.6085666666666666,3,14625
+F. Li 2024,10.1109/EIECC64539.2024.10929185,speck,7,0x00400000,MobileNet,0.504,,ciphertext pair,50 epochs and different architecture,gohr10_aligned,0.6105916666666666,3,102657
+F. Li 2024,10.1109/EIECC64539.2024.10929185,speck,7,0x00400000,MobileNet,0.504,,ciphertext pair,50 epochs and different architecture,gohr10,0.6103813333333333,3,102497
+F. Li 2024,10.1109/EIECC64539.2024.10929185,speck,7,0x00400000,MobileNet,0.504,,ciphertext pair,50 epochs and different architecture,gohr1_aligned,0.608522,3,44481
+F. Li 2024,10.1109/EIECC64539.2024.10929185,speck,7,0x00400000,MobileNet,0.504,,ciphertext pair,50 epochs and different architecture,gohr1,0.6061523333333333,3,44321
+F. Li 2024,10.1109/EIECC64539.2024.10929185,gift,4,0x000000000000000a,MobileNet,0.794,33937,ciphertext pair,50 epochs and different architecture,fused_aligned,0.9974326666666666,3,14985
+F. Li 2024,10.1109/EIECC64539.2024.10929185,gift,5,0x000000000000000a,MobileNet,0.592,33937,ciphertext pair,50 epochs and different architecture,fused_aligned,0.8135110000000001,3,14985
+F. Li 2024,10.1109/EIECC64539.2024.10929185,gift,6,0x000000000000000a,MobileNet,0.516,33937,ciphertext pair,50 epochs and different architecture,fused_aligned,0.6070993333333333,3,14985
+Xu et al. 2025,10.1109/TIFS.2025.3629547,gift,7,0x000000c000000000,DDC-selected,,,not matched,reported effective input difference,fused_aligned,0.524035,3,14985
+Xu et al. 2025,10.1109/TIFS.2025.3629547,gift,7,0x0000000000000e00,DDC-selected,,,not matched,reported effective input difference,fused_aligned,0.5269253333333334,3,14985
+Xu et al. 2025,10.1109/TIFS.2025.3629547,gift,7,0x0000000000000e00,DDC-selected,,,not matched,reported effective input difference,gohr10_aligned,0.5268253333333334,3,103137
+Xu et al. 2025,10.1109/TIFS.2025.3629547,gift,7,0x0000000000000e00,DDC-selected,,,not matched,reported effective input difference,gohr10,0.49956333333333336,3,102625
+Xu et al. 2025,10.1109/TIFS.2025.3629547,gift,7,0x0000000000000e00,DDC-selected,,,not matched,reported effective input difference,gohr1_aligned,0.5337643333333334,3,44961
+Xu et al. 2025,10.1109/TIFS.2025.3629547,gift,7,0x0000000000000e00,DDC-selected,,,not matched,reported effective input difference,gohr1,0.5003933333333332,3,44449
+L. Li et al. 2026,10.1109/JIOT.2026.3732987,gift,5,0x000000000000000e,ISRN,0.9999,,delta C and previous-round view,different representation and protocol,fused_aligned,0.880721,3,14985
+L. Li et al. 2026,10.1109/JIOT.2026.3732987,gift,5,0x000000000000000e,ISRN,0.9999,,delta C and previous-round view,different representation and protocol,gohr10_aligned,0.8871806666666666,3,103137
+L. Li et al. 2026,10.1109/JIOT.2026.3732987,gift,5,0x000000000000000e,ISRN,0.9999,,delta C and previous-round view,different representation and protocol,gohr10,0.8650983333333334,3,102625
+L. Li et al. 2026,10.1109/JIOT.2026.3732987,gift,5,0x000000000000000e,ISRN,0.9999,,delta C and previous-round view,different representation and protocol,gohr1_aligned,0.8866206666666666,3,44961
+L. Li et al. 2026,10.1109/JIOT.2026.3732987,gift,5,0x000000000000000e,ISRN,0.9999,,delta C and previous-round view,different representation and protocol,gohr1,0.845723,3,44449
+L. Li et al. 2026,10.1109/JIOT.2026.3732987,gift,6,0x0000000000c00000,ISRN,0.9492,,delta C and previous-round view,different representation and protocol,fused_aligned,0.6722429999999999,3,14985
+L. Li et al. 2026,10.1109/JIOT.2026.3732987,gift,6,0x0000000000c00000,ISRN,0.9492,,delta C and previous-round view,different representation and protocol,gohr10_aligned,0.6748206666666666,3,103137
+L. Li et al. 2026,10.1109/JIOT.2026.3732987,gift,6,0x0000000000c00000,ISRN,0.9492,,delta C and previous-round view,different representation and protocol,gohr10,0.6439663333333333,3,102625
+L. Li et al. 2026,10.1109/JIOT.2026.3732987,gift,6,0x0000000000c00000,ISRN,0.9492,,delta C and previous-round view,different representation and protocol,gohr1_aligned,0.6749703333333334,3,44961
+L. Li et al. 2026,10.1109/JIOT.2026.3732987,gift,6,0x0000000000c00000,ISRN,0.9492,,delta C and previous-round view,different representation and protocol,gohr1,0.633604,3,44449
+L. Li et al. 2026,10.1109/JIOT.2026.3732987,gift,7,0x0000000000c00000,ISRN,0.7981,,delta C and previous-round view,different representation and protocol,fused_aligned,0.522471,3,14985
+L. Li et al. 2026,10.1109/JIOT.2026.3732987,gift,8,0x00000000000e0000,ISRN,0.6015,,delta C and previous-round view,different representation and protocol,fused_aligned,0.5001466666666666,3,14985
+L. Li et al. 2026,10.1109/JIOT.2026.3732987,gift,8,0x00000000000e0000,ISRN,0.6015,,delta C and previous-round view,different representation and protocol,gohr10,0.49984233333333333,3,102625
+L. Li et al. 2026,10.1109/JIOT.2026.3732987,gift,8,0x00000000000e0000,ISRN,0.6015,,delta C and previous-round view,different representation and protocol,gohr1,0.499665,3,44449
+L. Li et al. 2026,10.1109/JIOT.2026.3732987,gift,9,0x00000000000e0000,ISRN,0.5198,,delta C and previous-round view,different representation and protocol,fused_aligned,0.4998803333333333,3,14985
+L. Li et al. 2026,10.1109/JIOT.2026.3732987,gift,9,0x00000000000e0000,ISRN,0.5198,,delta C and previous-round view,different representation and protocol,gohr10,0.49999666666666664,3,102625
+L. Li et al. 2026,10.1109/JIOT.2026.3732987,gift,9,0x00000000000e0000,ISRN,0.5198,,delta C and previous-round view,different representation and protocol,gohr1,0.5002219999999999,3,44449

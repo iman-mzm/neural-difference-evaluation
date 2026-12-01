@@ -1,0 +1,12 @@
+cipher,rounds,candidate_count,runs,no_significant_signal,all_practical_near_chance,maximum_accuracy,maximum_auc
+gift,4,2160,65,False,False,0.999732,0.999995557284
+gift,5,2160,75,False,False,0.887343,0.952553929204
+gift,6,2160,48,False,False,0.677589,0.7389603404380001
+gift,7,2160,52,False,False,0.542027,0.559957092338
+gift,8,2160,41,True,False,0.500583,0.500634672558
+gift,9,2160,39,True,False,0.501347,0.5012969380100001
+speck,5,528,45,False,False,0.928725,0.97483298373
+speck,6,528,29,False,False,0.786058,0.8622382953900001
+speck,7,528,33,False,False,0.610882,0.6516765458620001
+speck,8,528,28,True,False,0.500636,0.5012559138720001
+speck,9,528,30,True,False,0.500477,0.501099470686

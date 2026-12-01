@@ -1,0 +1,54 @@
+{
+  "profile": "run",
+  "config": {
+    "train": 10000000,
+    "val": 1000000,
+    "test": 1000000,
+    "epochs": 10,
+    "batch": 4096,
+    "jit": false,
+    "exposure": 4096,
+    "score": 4096,
+    "shortlist": 64,
+    "refine_exposure": 32768,
+    "refine_score": 32768,
+    "eval_passes": 2,
+    "confirm_score": 65536,
+    "pilot_train": 500000,
+    "pilot_val": 100000,
+    "pilot_test": 100000,
+    "pilot_epochs": 4
+  },
+  "seeds": [
+    11001,
+    11002,
+    11003
+  ],
+  "eval_seeds": [
+    12001,
+    12002,
+    12003
+  ],
+  "backend": "tensorflow",
+  "keras": "3.15.1",
+  "python": "3.12.14",
+  "precision": "mixed_float16",
+  "tensorflow": "2.21.0",
+  "devices": [
+    "PhysicalDevice(name='/physical_device:GPU:0', device_type='GPU')"
+  ],
+  "ablations": true,
+  "code": {
+    "nd/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "nd/ciphers.py": "b6e9f68acfc95cfdb6dc0bbfe6a7c601381dab38d8088bd675a2f682c5e43513",
+    "nd/data.py": "af28b463182cf9c0b775c90cb2f4aa2a27e0c89064dd7bafece9818f5258d1f9",
+    "nd/experiments.py": "24396ac31ef0bf5a1bfd25933d3f9065ed36fcfce5a0b4a8d55bc2a523bcdecb",
+    "nd/figures.py": "cbf5f1cc58c7097a6b6d6a88a2fe013fbf9c66693af05602a2e82c8990a22fe7",
+    "nd/models.py": "63986646405078d1f1e276641130b6d499ea27f618c46b9c078c3568ba7e667a",
+    "nd/report.py": "b051fc418480cd3e3e165bb8dcf0f7541175065496a33518de2fa8235fe696c6",
+    "nd/train.py": "26da52995a077f61caba866351310144d64d35affcdd0a3d58d4a25f5358683d",
+    "nd/cipher.c": "e5e707db8202055d2f57d56898934573c048b1f0c88b35cc0402f060e4c784a0",
+    "run.py": "a4853d2d9ed5a5e0e74b9d735df4c454ed8696aae5998f9bf9bd98ff3daa665d",
+    "references.csv": "a968c02b3dbb8f9bffb565404aa85f5784f458a9f16fd1d59f7fb489685c16e0"
+  }
+}

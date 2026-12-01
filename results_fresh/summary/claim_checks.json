@@ -1,0 +1,50 @@
+{
+  "status": "review_required",
+  "coverage": [
+    {
+      "cipher": "speck",
+      "rounds": [
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "expected_rounds": [
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "missing_rounds": [],
+      "last_two_no_significant_signal": true,
+      "last_two_practical_near_chance": false
+    },
+    {
+      "cipher": "gift",
+      "rounds": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "expected_rounds": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "missing_rounds": [],
+      "last_two_no_significant_signal": true,
+      "last_two_practical_near_chance": false
+    }
+  ],
+  "note": "No automated flag proves an absence of distinguishers. Review seed-level intervals, all reference checks and completeness before drawing conclusions.",
+  "paired_tests_available": 285,
+  "main_eval_passes": 2
+}
